@@ -1,0 +1,99 @@
+{
+  "site": {
+    "name": "Leonzon SeedGrower",
+    "tagline": "Where Quality Seeds Begin",
+    "description": "Quality certified rice seed (binhi) for Nueva Ecija farmers, grown and bagged in Mabini, Sto. Domingo. Call or text 0907 090 5231.",
+    "phone_display": "0907 090 5231",
+    "phone_intl": "+639070905231",
+    "address_line": "Mabini, Sto. Domingo",
+    "address_region": "Nueva Ecija, Philippines",
+    "map_query": "Mabini, Santo Domingo, Nueva Ecija, Philippines",
+    "hours": "Mon – Sat, 7:00 AM – 5:00 PM",
+    "year": 2026,
+    "url": "https://mrsafalpiya.github.io/leonzon-seedgrower",
+    "form_endpoint": ""
+  },
+
+  "featured": ["222", "super-222", "216", "402"],
+
+  "varieties": [
+    {
+      "slug": "534", "name": "534", "official": "NSIC Rc 534 (to be confirmed)",
+      "type": null, "maturity": null, "yield": null, "season": null,
+      "seed_class": null, "bags": null, "traits": [],
+      "desc": "Details for 534 are being confirmed. Call or text and we’ll tell you how it suits your field this season."
+    },
+    {
+      "slug": "222", "name": "222", "official": "NSIC Rc 222 (to be confirmed)",
+      "type": "Inbred", "maturity": "about 114 days", "yield": "about 6.1 t/ha", "season": "Wet & Dry",
+      "seed_class": null, "bags": null,
+      "traits": ["Dependable in both seasons", "Widely planted around Nueva Ecija", "Good grain quality"],
+      "desc": "A dependable all-rounder that farmers around Sto. Domingo plant season after season."
+    },
+    {
+      "slug": "dx", "name": "Dx", "official": null,
+      "type": null, "maturity": null, "yield": null, "season": null,
+      "seed_class": null, "bags": null, "traits": [],
+      "desc": "Details for Dx are being confirmed. Call or text and we’ll tell you how it suits your field this season."
+    },
+    {
+      "slug": "il29", "name": "Il29", "official": null,
+      "type": null, "maturity": null, "yield": null, "season": null,
+      "seed_class": null, "bags": null, "traits": [],
+      "desc": "Details for Il29 are being confirmed. Call or text and we’ll tell you how it suits your field this season."
+    },
+    {
+      "slug": "super-222", "name": "Super-222", "official": null,
+      "type": "Inbred", "maturity": "about 112 days", "yield": null, "season": "Wet & Dry",
+      "seed_class": null, "bags": null,
+      "traits": ["Strong tillering", "Even grain fill"],
+      "desc": "Our selection of 222, kept for strong tillering and even grain fill."
+    },
+    {
+      "slug": "604", "name": "604", "official": "NSIC Rc 604 (to be confirmed)",
+      "type": null, "maturity": null, "yield": null, "season": null,
+      "seed_class": null, "bags": null, "traits": [],
+      "desc": "Details for 604 are being confirmed. Call or text and we’ll tell you how it suits your field this season."
+    },
+    {
+      "slug": "600", "name": "600", "official": "NSIC Rc 600 (to be confirmed)",
+      "type": null, "maturity": null, "yield": null, "season": null,
+      "seed_class": null, "bags": null, "traits": [],
+      "desc": "Details for 600 are being confirmed. Call or text and we’ll tell you how it suits your field this season."
+    },
+    {
+      "slug": "402", "name": "402", "official": "NSIC Rc 402 (to be confirmed)",
+      "type": "Inbred", "maturity": "about 111 days", "yield": null, "season": "Wet",
+      "seed_class": null, "bags": null,
+      "traits": ["Early harvest", "Suits the wet season"],
+      "desc": "Planted in the wet season by farmers who want an early harvest."
+    },
+    {
+      "slug": "216", "name": "216", "official": "NSIC Rc 216 (to be confirmed)",
+      "type": "Inbred", "maturity": "about 112 days", "yield": "about 6.0 t/ha", "season": "Dry",
+      "seed_class": null, "bags": null,
+      "traits": ["Popular dry-season choice", "Best with reliable irrigation"],
+      "desc": "A popular dry-season choice for fields with reliable irrigation."
+    }
+  ],
+
+  "faqs": [
+    { "q": "Are your seeds certified?", "a": "Yes. Our seed crop is inspected in the field and tested before it is bagged, and every bag carries its seed tag showing the variety and seed class." },
+    { "q": "Which variety is best for my farm or season?", "a": "It depends on your field, water and planting month. Call or text us and we’ll recommend a variety for the wet or dry season." },
+    { "q": "What bag sizes do you sell?", "a": "Bag sizes depend on the variety and seed class. Call or text and we’ll tell you what’s available this season." },
+    { "q": "How much do your seeds cost?", "a": "Prices change by season, so we don’t list them here. Call or text and we’ll give you this season’s price." },
+    { "q": "Do you deliver, or do I pick up in Mabini?", "a": "You can collect your seed from us in Mabini, Sto. Domingo. Ask about delivery to your barangay when you call or text." },
+    { "q": "Do you sell in bulk to seed distributors?", "a": "Yes, we welcome enquiries from seed distributors. Use the same enquiry form, or call us to talk about quantities." },
+    { "q": "When should I order for the wet or dry season?", "a": "Ask us a few weeks before you plan to plant, for either season, so we can set your seed aside." },
+    { "q": "How do I pay?", "a": "We agree on payment when you call or text. Tell us how you’d like to pay and we’ll confirm what we can accept." }
+  ],
+
+  "about": {
+    "story": [
+      "Leonzon SeedGrower is a seed farm in Mabini, Sto. Domingo, in the heart of Nueva Ecija’s rice country.",
+      "We grow rice seed on our own fields, have it inspected and tested, then clean, dry and bag it ourselves, so the farmers around us can plant binhi they can trust."
+    ],
+    "mission": "To give every Nueva Ecija farmer <em>quality seed</em> they can trust, from planting to harvest.",
+    "commitment": "We stand behind every bag. If you have a question at transplanting or harvest, <em>call the same number you bought from.</em>"
+  }
+}

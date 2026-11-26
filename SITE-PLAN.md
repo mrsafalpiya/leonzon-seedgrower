@@ -2,6 +2,10 @@
 
 The agreed pages, flow and content for the prototype. The visual design will be planned separately. Terms used here are defined in [GLOSSARY.md](./GLOSSARY.md). Every made-up item is listed in [CONTENT-REVIEW.md](./CONTENT-REVIEW.md) for the client to check.
 
+## Design canvas
+
+The visual design lives on the Doop canvas **"Leonzon SeedGrower - Website"**, Doop ID **`OLMxzL1ABi`**. Design new pages and changes there.
+
 ## Main goal
 
 Turn visits into **Enquiries**, mostly by phone call or text. The site never takes orders or payments.

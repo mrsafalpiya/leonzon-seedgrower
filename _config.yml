@@ -1,0 +1,8 @@
+# GitHub Pages settings. The site is plain HTML, so Jekyll only copies files.
+# Keep the planning documents and the build tooling off the public site.
+exclude:
+  - README.md
+  - SITE-PLAN.md
+  - GLOSSARY.md
+  - CONTENT-REVIEW.md
+  - _build

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mrsafalpiya.github.io/leonzon-seedgrower/sitemap.xml

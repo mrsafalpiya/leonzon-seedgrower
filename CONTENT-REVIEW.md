@@ -52,6 +52,13 @@ For **each** variety, please confirm: type (inbred or hybrid), days to maturity,
 - [ ] **Bulk sales:** Do you sell to seed distributors? Is there a minimum order?
 - [ ] **When to order:** How far before the wet or dry season should farmers order?
 
+## Website (added when the site was built)
+
+- [ ] **About page wording:** The site plan asks for the client's own words for "Our mission" and "Our commitment to farmers", but the brief isn't in this repo. The site uses sample text (in `_build/content.json` → `about`). Please send the real wording.
+- [ ] **Our story:** The About story is sample text. Please confirm or rewrite it.
+- [ ] **Enquiry form destination:** Where should form enquiries go (email, Messenger, a form service)? Until one is set in `site.form_endpoint`, the form sends nothing.
+- [ ] **Variety details on the site:** Type, maturity and season shown for 222, Super-222, 216 and 402 are sample values; the other five show "To be confirmed".
+
 ## Copy
 
 - [ ] **FAQ answers:** All 8 answers are sample text. Please review them.
